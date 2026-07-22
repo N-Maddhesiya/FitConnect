@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/node_modules
+frontend/dist
+backend/node_modules
+
+build/
+uploads/
+.DS_Store
