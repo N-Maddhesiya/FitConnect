@@ -1,49 +1,55 @@
-# 🛒 ClickKart
+# 🏋️ FitConnect – MERN Trainer Discovery & Hiring Platform
 
-A modern full-stack MERN e-commerce platform where users can browse products, manage shopping carts, authenticate securely, and place orders through a responsive web interface.
+> A full-stack MERN application that connects **gym owners** with **certified fitness trainers** through verified professional profiles, intelligent search, and streamlined hiring workflows.
 ![Alt text](c.png)
 
 ---
 
-## 🚀 Overview
+# 🚀 Overview
 
-ClickKart demonstrates the implementation of a production-style e-commerce application using the MERN stack. It focuses on scalable backend APIs, secure authentication, responsive UI, and complete product management.
+Finding qualified trainers is still a manual process involving WhatsApp groups, referrals, and social media.
+
+**FitConnect** digitizes this process by providing a platform where:
+
+- Trainers build verified professional profiles.
+- Gym owners search trainers using multiple filters.
+- Hiring requests are sent directly through the platform.
+- Certificates increase trust through verification badges.
+
+The platform focuses on **speed, simplicity, and secure authentication** rather than becoming a complex marketplace.
 
 ---
 
-## ✨ Key Features
+# ✨ Key Features
 
-### 👤 User
-- JWT Authentication
-- Secure Login & Registration
-- Browse Products
-- Search & Filter Products
-- Product Details Page
-- Shopping Cart
-- Checkout Workflow
-- Order History
+## 👨‍🏫 Trainer Portal
 
-### 🛍 Product Management
-- Add Products
-- Update Products
-- Delete Products
-- Product Categories
-- Product Images
-- Inventory Management
+- Secure JWT Authentication
+- Professional Trainer Profile
+- Upload Certificates
+- Verification Badge
+- Experience & Skills
+- Availability Status
+- Location Information
 
-### ⚙️ Backend
-- RESTful APIs
-- JWT Authentication
-- Password Hashing (bcrypt)
-- MongoDB Database
-- Error Handling
-- Input Validation
+## 🏢 Gym Owner Portal
 
-### 💻 Frontend
-- Responsive React UI
-- React Router
-- Dynamic Components
-- API Integration using Axios
+- Search Trainers
+- Filter by
+  - Skills
+  - Experience
+  - Location
+  - Verification
+- View Detailed Profiles
+- Send Hiring Requests
+
+## 🌐 General
+
+- Responsive UI
+- Role-Based Access Control
+- REST API Architecture
+- Secure Password Hashing
+- Modular Backend Structure
 
 ---
 
@@ -52,135 +58,136 @@ ClickKart demonstrates the implementation of a production-style e-commerce appli
 ```
 React (Frontend)
         │
-     Axios API
+Axios REST API
         │
-Node.js + Express
+Express.js Backend
         │
-   MongoDB Atlas
+Authentication (JWT)
+        │
+MongoDB Atlas Database
 ```
 
 ---
 
 # 🛠 Tech Stack
 
-## Frontend
-- React.js
-- React Router
-- Axios
-- CSS / Tailwind (if applicable)
-
-## Backend
-- Node.js
-- Express.js
-- JWT
-- bcrypt
-
-## Database
-- MongoDB
-- Mongoose
+| Frontend | Backend | Database | Deployment |
+|-----------|----------|-----------|------------|
+| React.js | Node.js | MongoDB Atlas | Vercel |
+| Vite | Express.js | Mongoose | Render |
+| Tailwind CSS | JWT | | |
+| Axios | Multer | | |
 
 ---
 
-# 📂 Project Structure
+# 📸 Screenshots
+
+> Add screenshots here
+
+- Landing Page
+- Trainer Dashboard
+- Gym Owner Dashboard
+- Search Page
+- Trainer Profile
+
+---
+
+# 📂 Folder Structure
 
 ```
-ClickKart/
+FitConnect
 │
-├── frontend/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   └── App.jsx
+├── frontend
+│   ├── components
+│   ├── pages
+│   ├── routes
+│   ├── context
+│   └── services
 │
-├── backend/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   └── server.js
+├── backend
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   ├── middleware
+│   ├── config
+│   └── uploads
 │
 └── README.md
 ```
 
 ---
 
-# ⚡ Getting Started
-
-## Clone Repository
-
-```bash
-git clone https://github.com/N-Maddhesiya/ClickKart.git
-cd ClickKart
-```
-
-## Backend
-
-```bash
-cd backend
-npm install
-npm run dev
-```
-
-## Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
----
-
-# 🔑 Environment Variables
+# 🔐 Authentication Flow
 
 ```
-PORT=5000
-MONGODB_URI=your_connection_string
-JWT_SECRET=your_secret
-CLIENT_URL=http://localhost:5173
+User Login
+      │
+JWT Generated
+      │
+Protected Routes
+      │
+Role Validation
+      │
+Trainer / Gym Owner Dashboard
 ```
 
 ---
 
 # 📡 API Modules
 
-- Authentication
-- Products
-- Cart
-- Orders
-- Users
+Authentication
+
+- Login
+- Signup
+
+Trainer
+
+- Profile
+- Certificate Upload
+- Search
+- Update
+
+Requests
+
+- Send Request
 
 ---
 
-# 📈 Highlights
+# ⚡ Technical Highlights
 
-✔ Full MERN Stack Application
+✔ JWT Authentication
 
-✔ Secure JWT Authentication
+✔ Role-Based Authorization
 
-✔ RESTful API Architecture
+✔ RESTful API Design
 
-✔ Responsive User Interface
+✔ Certificate Upload using Multer
 
-✔ CRUD Product Management
+✔ MongoDB Atlas Integration
 
-✔ Shopping Cart & Checkout
+✔ Responsive React UI
 
-✔ MongoDB Integration
+✔ Modular MERN Architecture
 
----
-
-# 🚀 Future Enhancements
-
-- Payment Gateway (Stripe/Razorpay)
-- Wishlist
-- Product Reviews
-- Admin Dashboard
-- Order Tracking
-- Email Notifications
+✔ Deployable on Vercel + Render
 
 ---
 
-# 📄 Resume Description
+# 🚀 Future Improvements
 
-**ClickKart** is a full-stack MERN e-commerce platform that enables secure user authentication, product management, shopping cart functionality, and order processing through RESTful APIs and a responsive React-based user interface.
+- Real-time chat
+- Notifications
+- AI Trainer Recommendation
+- Google Maps Integration
+- Calendar Scheduling
+- Payment Integration
+- Admin Verification Panel
+
+---
+
+# 👨‍💻 Author
+
+**Nileshwar Maddhesiya**
+
+GitHub:
+https://github.com/N-Maddhesiya
