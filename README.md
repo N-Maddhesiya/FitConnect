@@ -1,207 +1,185 @@
-# FitConnect
+# 🛒 ClickKart
 
-FitConnect is a lightweight MERN web app for gym trainers and gym owners. Trainers can create professional profiles, upload certificates, and show a verified badge when approved. Gym owners can search trainers by skill, location, and verification status, then send a simple hire/request action.
+A modern full-stack MERN e-commerce platform where users can browse products, manage shopping carts, authenticate securely, and place orders through a responsive web interface.
+![Alt text](images/c.png)
+---
 
-## Problem Statement
+## 🚀 Overview
 
-Gym trainers often have no easy, clean place to present their qualifications, certificates, and availability. Gym owners need a quick way to discover verified trainers without building a full marketplace or hiring system.
+ClickKart demonstrates the implementation of a production-style e-commerce application using the MERN stack. It focuses on scalable backend APIs, secure authentication, responsive UI, and complete product management.
 
-## Features
+---
 
-- JWT signup and login
-- Two roles only: Trainer and Gym Owner
-- Trainer profile with:
-  - Name
-  - Profile photo URL
-  - Bio
-  - Skills
-  - Experience
-  - Location
-  - Availability
-  - Certificate upload
-  - Verification badge
-- Gym owner can:
-  - View trainer profiles
-  - Search by skill, location, and verified status
-  - Send a simple request/hire action
-- Public landing page with featured trainers
-- Responsive UI
-- Minimal and deployable architecture
+## ✨ Key Features
 
-## Tech Stack
+### 👤 User
+- JWT Authentication
+- Secure Login & Registration
+- Browse Products
+- Search & Filter Products
+- Product Details Page
+- Shopping Cart
+- Checkout Workflow
+- Order History
 
-### Frontend
+### 🛍 Product Management
+- Add Products
+- Update Products
+- Delete Products
+- Product Categories
+- Product Images
+- Inventory Management
+
+### ⚙️ Backend
+- RESTful APIs
+- JWT Authentication
+- Password Hashing (bcrypt)
+- MongoDB Database
+- Error Handling
+- Input Validation
+
+### 💻 Frontend
+- Responsive React UI
+- React Router
+- Dynamic Components
+- API Integration using Axios
+
+---
+
+# 🏗 Architecture
+
+```
+React (Frontend)
+        │
+     Axios API
+        │
+Node.js + Express
+        │
+   MongoDB Atlas
+```
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
 - React.js
-- Vite
-- React Router DOM
-- Tailwind CSS
+- React Router
 - Axios
+- CSS / Tailwind (if applicable)
 
-### Backend
+## Backend
 - Node.js
 - Express.js
+- JWT
+- bcrypt
+
+## Database
 - MongoDB
 - Mongoose
-- JWT authentication
-- bcrypt
-- multer
 
-### Deployment
-- Frontend: Vercel
-- Backend: Render
-- Database: MongoDB Atlas
+---
 
-## Folder Structure
+# 📂 Project Structure
 
-```bash
-FitConnect/
-  frontend/
-    src/
-      components/
-      context/
-      pages/
-      routes/
-      services/
-      assets/
-  backend/
-    config/
-    controllers/
-    middleware/
-    models/
-    routes/
-    uploads/
-    scripts/
-  README.md
+```
+ClickKart/
+│
+├── frontend/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   └── App.jsx
+│
+├── backend/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   └── server.js
+│
+└── README.md
 ```
 
-## Setup Instructions
+---
 
-### 1) Clone and open the project
+# ⚡ Getting Started
+
+## Clone Repository
+
 ```bash
-git clone <your-github-repo-url>
-cd FitConnect
+git clone https://github.com/N-Maddhesiya/ClickKart.git
+cd ClickKart
 ```
 
-### 2) Backend setup
+## Backend
+
 ```bash
 cd backend
 npm install
-cp .env.example .env
-```
-
-Edit `backend/.env`:
-```env
-PORT=5000
-MONGODB_URI=your_mongodb_atlas_connection_string
-JWT_SECRET=your_super_secret_key
-CLIENT_URL=http://localhost:5173
-```
-
-Start the backend:
-```bash
 npm run dev
 ```
 
-### 3) Frontend setup
-Open a new terminal:
+## Frontend
+
 ```bash
 cd frontend
 npm install
-cp .env.example .env
-```
-
-Edit `frontend/.env`:
-```env
-VITE_API_URL=http://localhost:5000/api
-```
-
-Start the frontend:
-```bash
 npm run dev
 ```
 
-### 4) Seed demo data
-From the backend folder:
-```bash
-npm run seed
+---
+
+# 🔑 Environment Variables
+
+```
+PORT=5000
+MONGODB_URI=your_connection_string
+JWT_SECRET=your_secret
+CLIENT_URL=http://localhost:5173
 ```
 
-This creates demo trainer profiles and a gym owner account.
+---
 
-## Demo Login Credentials
+# 📡 API Modules
 
-After seeding:
+- Authentication
+- Products
+- Cart
+- Orders
+- Users
 
-### Gym Owner
-- Email: `owner@fitconnect.com`
-- Password: `password123`
+---
 
-### Trainers
-- Email: `alex@fitconnect.com`
-- Password: `password123`
-- Email: `maria@fitconnect.com`
-- Password: `password123`
-- Email: `john@fitconnect.com`
-- Password: `password123`
+# 📈 Highlights
 
-## API Endpoints
+✔ Full MERN Stack Application
 
-### Auth
-- `POST /api/auth/signup`
-- `POST /api/auth/login`
+✔ Secure JWT Authentication
 
-### Trainers
-- `GET /api/trainers`
-- `GET /api/trainers/search`
-- `GET /api/trainers/:id`
-- `GET /api/trainers/profile`
-- `PUT /api/trainers/profile`
-- `POST /api/trainers/upload-certificate`
+✔ RESTful API Architecture
 
-### Requests
-- `POST /api/requests/send`
+✔ Responsive User Interface
 
-## Deployment Steps
+✔ CRUD Product Management
 
-### MongoDB Atlas
-1. Create a cluster
-2. Create a database user
-3. Allow network access
-4. Copy the connection string into `MONGODB_URI`
+✔ Shopping Cart & Checkout
 
-### Render Backend
-1. Create a new Web Service
-2. Connect your GitHub repo
-3. Set root directory to `backend`
-4. Build command: `npm install`
-5. Start command: `npm start`
-6. Add environment variables:
-   - `PORT=5000`
-   - `MONGODB_URI=...`
-   - `JWT_SECRET=...`
-   - `CLIENT_URL=https://your-vercel-app.vercel.app`
+✔ MongoDB Integration
 
-### Vercel Frontend
-1. Create a new project from GitHub
-2. Set root directory to `frontend`
-3. Add environment variable:
-   - `VITE_API_URL=https://your-render-app.onrender.com/api`
-4. Deploy
+---
 
-## Future Scope
+# 🚀 Future Enhancements
 
-- Cloud storage for certificates
-- Image upload for profile photos
-- Request inbox for gym owners
-- Messaging
-- Better analytics
-- Role-based verification workflow
+- Payment Gateway (Stripe/Razorpay)
+- Wishlist
+- Product Reviews
+- Admin Dashboard
+- Order Tracking
+- Email Notifications
 
-## Resume Project Description
+---
 
-**FitConnect** is a MERN-based trainer discovery platform where gym trainers create verified profiles, upload certificates, and gym owners search and send hiring requests using skill, location, and verification filters.
+# 📄 Resume Description
 
-## Notes
-
-- Certificate storage currently uses local uploads for simplicity.
-- Verification is simulated with a profile flag and seed data, keeping the project fast to build and easy to deploy.
+**ClickKart** is a full-stack MERN e-commerce platform that enables secure user authentication, product management, shopping cart functionality, and order processing through RESTful APIs and a responsive React-based user interface.
