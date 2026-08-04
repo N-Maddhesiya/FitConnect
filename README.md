@@ -1,7 +1,6 @@
 # 🛒 ClickKart
 
 A modern full-stack MERN e-commerce platform where users can browse products, manage shopping carts, authenticate securely, and place orders through a responsive web interface.
-![Alt text](images/c.png)
 ![Alt text](c.png)
 
 ---
